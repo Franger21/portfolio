@@ -1,0 +1,26 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 165px;
+    background-color: rgb(2, 2, 75);
+    color: rgb(31, 108, 240);
+}
+header h3{
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: rgb(31, 108,240);
+   
+    text-align: right
+
+}
+header img {
+    border-radius: 15%;
+    margin-top: 10px;
+    transition: transform 0.3s;
+    width: 300px;
+    height: 300px;
+}
+img:hover {
+    transform: scale(1.05);
+}
