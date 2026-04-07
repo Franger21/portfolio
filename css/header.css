@@ -2,10 +2,22 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 165px;
-    background-color: rgb(2, 2, 75);
-    color: rgb(31, 108, 240);
+
+    min-height: 100vh;
+
+    padding: 0 120px;
+    background: linear-gradient(to right, #0a0f2c, #0d1b4c);
+
+    color: white;
 }
+header img {
+    border-radius: 15%;
+    transition: transform 0.3s;
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+}
+
 header h3{
     font-size: 3em;
     margin-bottom: 20px;
@@ -14,13 +26,51 @@ header h3{
     text-align: right
 
 }
-header img {
-    border-radius: 15%;
-    margin-top: 10px;
-    transition: transform 0.3s;
-    width: 300px;
-    height: 300px;
-}
+
 img:hover {
     transform: scale(1.05);
+}
+.introduccion {
+    max-width: clamp(280px, 80vw, 600px);
+    margin: 0 auto 2rem;
+}
+
+.introduccion h1 {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: bold;
+    margin-bottom: clamp(1.25rem, 3vw, 2rem);
+    color: var(--primary);
+}
+.descripcion {
+    font-size: clamp(1rem, 1.4vw, 1.15rem);
+    line-height: 1.6;
+    margin-bottom: clamp(1.5rem, 4vw, 2rem);
+    color: var(--text-secondary);
+}
+
+.redes {
+    margin-bottom: clamp(1.5rem, 4vw, 2rem);
+}
+
+.redes a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(40px, 6vw, 55px);
+    height: clamp(40px, 6vw, 55px);
+    margin-right: clamp(0.75rem, 2vw, 1rem);
+}
+
+.redes a img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.imagen {
+    width: clamp(180px, 28vw, 300px);
+    height: auto;
+    display: block;
+    margin: clamp(1rem, 3vw, 2rem) auto;
+    border-radius: 1rem;
 }
