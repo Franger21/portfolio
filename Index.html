@@ -1,31 +1,35 @@
 <!DOCTYPE html>
-<html 
+<html>
 <head>
     <title>Portfolio - Francisco Gerber</title>
     <link rel="stylesheet" href="https://necolas.github.io/normalize.css/8.0.1/normalize.css">
-    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="./css/Styles.css">
     <link rel="stylesheet" href="./css/footer.css">
     <link rel="stylesheet" href="./css/header.css">
     <link rel="stylesheet" href="./css/main.css">
     <link rel="stylesheet" href="./css/navigation.css">
-    <link rel="stylesheet" href="contacto.html">
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>  
 <body>
-     <nav>
+    <nav>
+           <label for="theme-toggle" class="theme-icon"><img src="assent/fotoboton/6559203.png" alt="Tema"> <input type="checkbox" id="theme-toggle" class="theme-toggle"></label>
+           
             <ul>
                 <li><a href="#sobre-mi">Sobre mí</a></li> 
                 <li><a href="#habilidades">Habilidades</a></li>
                 <li><a href="#experiencia">Experiencia</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="contacto.html #contacto">Contacto</a></li>
+                <li><a href="./contacto.html#contacto">Contacto</a></li>
             </ul>
+             
     </nav>
     <header>
         <div class="introduccion">
           <h1>Francisco Gerber</h1>
 
-        <p class="descripcion">
+        <p class="descripcion roboto">
             Systems Analyst con enfoque en desarrollo y soluciones en sistemas, optimización de procesos y mejora continua mediante herramientas tecnológicas.
         </p>
          <div class="redes">
@@ -46,12 +50,12 @@
     </header>
    
     <main>
-        <div class="sobre-mi" id="sobre-mi">
+        <section class="sobre-mi fade" id="sobre-mi">
             <h3>Sobre mí</h3>
             <p> Soy Francisco Gerber, soy de Morteros, hice el primario en la Bernandino Rivadavia y la secundaria en la Ipemyt 286 en la especialidad en Economía y Administración. .</p>
             <p> Actualmente estoy estudiando, estoy en mi 3er año de Ingeniería en Sistemas de Información, sin experiencia previa en el área pero con muchas ganas de aprender y crecer profesionalmente, comprender como se maneja los sistemas y saber que información se necesita para su desarrollo.</p>
-        </div>
-        <div class="habilidades" id="habilidades">
+        </section>
+        <section class="habilidades fade" id="habilidades">
         <h3>Habilidades</h3>
             <ul>
                 <li data-name="Python"><img src="assent/fotohabilidad/Python.png" alt="Python"></li>
@@ -66,21 +70,20 @@
                 <li data-name="C"><img src="assent/fotohabilidad/C_Logo.png" alt="C"></li>
             </ul>
                 
-        </div>
-        <div class="experiencia" id="experiencia">
+        </section>
+        <section class="experiencia fade" id="experiencia">
         <h3>Experiencia</h3>
-            <P> Algoritmo y Estructura de Datos, tuvimos viendo C y Python. Por mi parte, estuve viendo varios videos y haciendo ejercicios sobre HTML y CSS. </P>
-        </div>
-        <div class="proyectos" id="proyectos">
+            <P> Algoritmo y Estructura de Datos, tuvimos viendo C y Python.</P>
+            <P> Por mi parte, estuve viendo varios videos y haciendo ejercicios sobre HTML y CSS. </P>
+        </section>
+        <section class="proyectos fade" id="proyectos">
             <h3>Proyectos</h3>
             <p> Este fue uno de mi primeros proyectos, lo hice porque me gusta mucho la chocolina y quería compartir la receta, es un postre muy fácil de hacer y queda muy rico, lo hice con HTML y CSS, sabiendo lo básico.</p>
-           <a href="Proyecto.html" target="_blank">postre de chocolina
+           <a href="Proyecto.html" target="_blank"><b>RESETA DE CHOCOLINA</b>
            </a>
-
-           
-           <p> En este momento quiero seguir mejorando mis habilidades en desarrollo web, especialmente java script para poder crear aplicaciones más interactivas y dinámicas, poder mezclar HTML y CSS, y hacer un pagina mas atractiva.</p>
-        </div>
-
+           <p>Aplicación web de notas desarrollada con HTML y CSS, enfocada en la organización de ideas mediante un diseño moderno y responsive.</p>
+           <a href="notas.html" target="_blank"><b>NOTAS</b></a>
+        </section>
     </main>
 <footer>
     <div class="footer-contenido">

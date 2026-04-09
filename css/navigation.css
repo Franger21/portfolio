@@ -1,6 +1,13 @@
 nav {
     background-color: #000000;
-     padding: 25px;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center ;
+}
+nav img {
+    width: 20px;
+    height: 20px
 }
 nav ul {
     list-style: none;
@@ -17,4 +24,15 @@ nav a {
 
 nav a:hover {
     color: rgb(255, 255, 255);
+}
+nav label input{
+   display: none;
+}
+nav label {
+    padding: 10px 10px;
+    border-radius: 5px;
+    background-color: rgb(31, 108, 240);
+    color: white;
+    cursor: pointer;
+    display: flex;
 }

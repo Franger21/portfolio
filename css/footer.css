@@ -1,5 +1,5 @@
 footer {
-    background-color: #111;
+    background: var(--background-footer-gradient);
     color: white;
     text-align: center;
     padding: 15px 0; 

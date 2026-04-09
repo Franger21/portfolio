@@ -1,7 +1,7 @@
-@import url('./css/header.css');
-@import url('./css/navigation.css');
-@import url('./css/footer.css');
-@import url('./css/main.css');
+@import './css/header.css';
+@import './css/navigation.css';
+@import './css/footer.css';
+@import './css/main.css';
 
 :root {
     --bg: #ffffff;
@@ -9,6 +9,29 @@
     --text-secondary: #939292;
     --primary: rgb(59, 130, 246);
     --surface-card: #f8fafc;
+
+
+    --background-gradient: linear-gradient(to right, #0a0f2c, #0d1b4c);
+    --background-footer-gradient: linear-gradient(to right, #000000, #000000);
+}
+
+:root:has(#theme-toggle:checked) {
+    --bg: #121212;
+    --text: #ffffff;
+    --text-secondary: #cccccc;
+    --primary: rgb(59, 130, 246);
+    --surface-card: #1e1e1e;
+    
+    --background-gradient: linear-gradient(to right, #0a0f2c, #0d1b4c);
+    --background-footer-gradient: var(--background-gradient);
+}
+.roboto {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
 }
 
 * {

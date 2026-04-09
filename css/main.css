@@ -9,17 +9,17 @@ h3,
 .habilidades,
 .experiencia,
 .proyectos {
-    background-color: rgb(255, 255, 255);
+    background-color: var(--bg);
     padding: clamp(0.75rem, 2vw, 1.25rem) clamp(1rem, 3vw, 2rem);
     margin-bottom: clamp(1rem, 3vw, 2rem);
     border-radius: 10px;
-    box-shadow: 0 0 10px rgb(244, 244, 244);
+    box-shadow: 0 0 10px var(--bg);
 }
 
 h2,
 h3 {
     margin-bottom: clamp(0.75rem, 2vw, 1rem);
-    color: #000000;
+    color: var(--text);
     text-align: center;
     background-color: var(--primary);
     padding: clamp(0.75rem, 2vw, 1rem);
@@ -96,12 +96,16 @@ ul {
 .habilidades ul li:hover {
     transform: scale(1.2);
 }
+.fade {
+    position: relative;
+    overflow: hidden;
+}
 
-.habilidades li {
+.fade li {
     position: relative;
 }
 
-.habilidades li::after {
+.fade li::after {
     content: attr(data-name);
     position: absolute;
     bottom: clamp(-35px, -3vw, -25px);
@@ -117,13 +121,13 @@ ul {
     transition: all 0.2s ease;
 }
 
-.habilidades li:hover::after {
+.fade li:hover::after {
     opacity: 1;
     transform: translateX(-50%) translateY(0);
 }
 
-.habilidades::before,
-.habilidades::after {
+.fade::before,
+.fade::after {
     content: "";
     position: absolute;
     top: 0;
@@ -133,12 +137,12 @@ ul {
     pointer-events: none;
 }
 
-.habilidades::before {
+.fade::before {
     left: 0;
     background: linear-gradient(to right, var(--surface-card), transparent);
 }
 
-.habilidades::after {
+.fade::after {
     right: 0;
     background: linear-gradient(to left, var(--surface-card), transparent);
 }
@@ -156,21 +160,20 @@ ul {
     
 }
 .proyectos a {
-    display: inline-block;
-    margin-top: clamp(1rem, 2vw, 3rem);
-    padding: clamp(0.75rem, 2vw, 1.25rem) clamp(1.25rem, 4vw, 2rem);
-    background-color: var(--primary);
-    color: #fff;
+  display: flex;
+   justify-content: center;   
+   align-items: center;   
     text-decoration: none;
-    border-radius: 8px;
-    transition: background-color 0.3s ease;
-    margin-bottom: clamp(1rem, 2vw, 3rem);
+    color : var(--text);  
+
+    background-color: var(--bg);
+    border-radius: 10px;
+    padding: 2px 2px;
+    margin-bottom: 50px;
+    transition: all 0.3s ease;
 }
-.proyectos a img {
-    display: block;
-    margin-top: clamp(1rem, 2vw, 3rem);
-    width: clamp(200px, 50vw, 400px);
-    height: auto;
-    border-radius: 8px;
-    transition: transform 0.3s ease;
+.proyectos a:hover {
+    background-color: rgb(13, 27, 76);
+    transform: translateX(5px);
+
 }
